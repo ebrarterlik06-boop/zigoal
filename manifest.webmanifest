@@ -1,0 +1,33 @@
+{
+ "name": "Zigoal",
+ "short_name": "Zigoal",
+ "description": "Dribble, pass, score. A one-finger football game with 20 levels. / Çalım at, pas ver, gol at. Tek parmakla futbol.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#5fa548",
+ "theme_color": "#ff9d6c",
+ "categories": [
+  "games",
+  "sports"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
