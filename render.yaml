@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: zigoal
+    runtime: static
+    branch: main
+    buildCommand: echo hazir
+    staticPublishPath: .
